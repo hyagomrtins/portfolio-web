@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio Pessoal de Thiago - Desenvolvedor Full-Stack focado em construir experiências digitais modernas, eficientes e de alto impacto visual.">
+    <meta name="author" content="Thiago">
+    <meta name="theme-color" content="#080B10">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Thiago | Desenvolvedor Full-Stack & UI/UX Designer">
+    <meta property="og:description" content="Explore meus projetos fictícios, habilidades técnicas e entre em contato para desenvolvermos algo incrível juntos.">
+    <meta property="og:image" content="assets/og-image.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <title>Thiago | Portfólio Pessoal</title>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Glowing Background Gradients -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="main-header">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="logo-link">
+                <span class="logo-accent">&lt;</span>Thiago<span class="logo-accent">/&gt;</span>
+            </a>
+            <nav class="nav-menu" id="navigation-menu">
+                <a href="#sobre" class="nav-link" id="link-sobre">Sobre Mim</a>
+                <a href="#habilidades" class="nav-link" id="link-habilidades">Habilidades</a>
+                <a href="#projetos" class="nav-link" id="link-projetos">Projetos</a>
+                <a href="#contato" class="nav-link nav-btn" id="link-contato">Contato</a>
+            </nav>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" id="menu-toggle-btn" aria-label="Toggle Navigation Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-content">
+                <div class="hero-badge" id="hero-status-badge">
+                    <span class="pulse-indicator"></span>Disponível para novos projetos
+                </div>
+                <h1 class="hero-title" id="hero-main-title">
+                    Olá, eu sou <span class="gradient-text">Thiago</span>
+                </h1>
+                <h2 class="hero-subtitle" id="hero-dynamic-subtitle">
+                    Eu crio <span class="typing-text" id="typing-target"></span><span class="typing-cursor">|</span>
+                </h2>
+                <p class="hero-description" id="hero-text-p">
+                    Desenvolvedor Full-Stack especializado em arquiteturas elegantes, código performático e interfaces interativas modernas que cativam usuários.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projetos" class="btn btn-primary" id="btn-hero-projects">
+                        Ver Projetos
+                        <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#contato" class="btn btn-secondary" id="btn-hero-contact">Fale Comigo</a>
+                </div>
+            </div>
+            <div class="hero-visual" id="hero-canvas-visual">
+                <!-- Glowing geometric shapes representation in CSS -->
+                <div class="sphere-wrapper">
+                    <div class="sphere"></div>
+                    <div class="sphere-glow"></div>
+                    <div class="orbit orbit-1"></div>
+                    <div class="orbit orbit-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about-section section-padding" id="sobre">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tagline">Minha Jornada</span>
+                    <h2 class="section-title">Sobre Mim</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <p class="paragraph-lead">
+                            Sou um desenvolvedor apaixonado por transformar desafios complexos em soluções digitais fluidas e elegantes.
+                        </p>
+                        <p class="paragraph-body">
+                            Minha jornada no desenvolvimento web começou com a curiosidade de entender como as coisas funcionam sob o capô. Hoje, combino rigor de engenharia com design refinado para criar aplicações web que não apenas funcionam perfeitamente, mas também oferecem experiências de uso deliciosas e ágeis. 
+                        </p>
+                        <p class="paragraph-body">
+                            Prezo pela escrita de código limpo, componentização inteligente, otimização de performance técnica e acessibilidade digital, garantindo que cada site ou web app que eu crio seja robusto e inclusivo.
+                        </p>
+                    </div>
+                    
+                    <div class="about-stats-card" id="stats-container">
+                        <div class="stat-item" id="stat-experience">
+                            <div class="stat-number gradient-text">3+</div>
+                            <div class="stat-label">Anos de Experiência</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item" id="stat-projects">
+                            <div class="stat-number gradient-text">20+</div>
+                            <div class="stat-label">Projetos Concluídos</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item" id="stat-hours">
+                            <div class="stat-number gradient-text">99%</div>
+                            <div class="stat-label">Satisfação do Cliente</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section section-padding" id="habilidades">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tagline">Conhecimento Técnico</span>
+                    <h2 class="section-title">Minhas Habilidades</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Category Frontend -->
+                    <div class="skills-category" id="skills-cat-frontend">
+                        <div class="category-header">
+                            <div class="category-icon" style="color: hsl(190, 100%, 45%);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                    <polyline points="2 17 12 22 22 17"></polyline>
+                                    <polyline points="2 12 12 17 22 12"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Frontend & UI/UX</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge" id="skill-html">HTML5</div>
+                            <div class="skill-badge" id="skill-css">CSS3 / SASS</div>
+                            <div class="skill-badge" id="skill-js">JavaScript (ES6+)</div>
+                            <div class="skill-badge" id="skill-responsive">Design Responsivo</div>
+                            <div class="skill-badge" id="skill-animations">CSS Animations</div>
+                            <div class="skill-badge" id="skill-accessibility">Acessibilidade (a11y)</div>
+                        </div>
+                    </div>
+
+                    <!-- Category Backend & Core -->
+                    <div class="skills-category" id="skills-cat-backend">
+                        <div class="category-header">
+                            <div class="category-icon" style="color: hsl(263, 90%, 65%);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                    <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+                                    <path d="M3 12A9 3 0 0 0 21 12"></path>
+                                </svg>
+                            </div>
+                            <h3>Backend & Lógica</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge" id="skill-nodejs">Node.js</div>
+                            <div class="skill-badge" id="skill-rest">APIs RESTful</div>
+                            <div class="skill-badge" id="skill-json">JSON / XML</div>
+                            <div class="skill-badge" id="skill-datastructures">Estruturas de Dados</div>
+                            <div class="skill-badge" id="skill-algorithms">Lógica Algorítmica</div>
+                        </div>
+                    </div>
+
+                    <!-- Category Tools & Workflow -->
+                    <div class="skills-category" id="skills-cat-tools">
+                        <div class="category-header">
+                            <div class="category-icon" style="color: hsl(150, 80%, 45%);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                                </svg>
+                            </div>
+                            <h3>Ferramentas & Workflow</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge" id="skill-git">Git & GitHub</div>
+                            <div class="skill-badge" id="skill-figma">Figma UI Design</div>
+                            <div class="skill-badge" id="skill-npm">npm / Yarn</div>
+                            <div class="skill-badge" id="skill-devtools">Chrome DevTools</div>
+                            <div class="skill-badge" id="skill-terminal">CLI / PowerShell</div>
+                            <div class="skill-badge" id="skill-clean-code">Clean Code</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section section-padding" id="projetos">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tagline">Portfólio Fictício</span>
+                    <h2 class="section-title">Projetos Destacados</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card" id="project-card-1" data-project="1">
+                        <div class="project-image-wrapper">
+                            <div class="project-image-placeholder p-gradient-1">
+                                <svg class="project-visual-icon" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                                </svg>
+                            </div>
+                            <div class="project-category-badge">SaaS & Dashboard</div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">ApexAnalytics</h3>
+                            <p class="project-summary">Um painel de controle analítico avançado focado no rastreamento de conversão em tempo real e análise preditiva com inteligência artificial integrada.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS Grid</span>
+                                <span class="tag">Vanilla JS</span>
+                                <span class="tag">SVG Charts</span>
+                            </div>
+                            <button class="btn btn-card btn-view-more" id="btn-project-1" data-project="1">
+                                Ver mais
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card" id="project-card-2" data-project="2">
+                        <div class="project-image-wrapper">
+                            <div class="project-image-placeholder p-gradient-2">
+                                <svg class="project-visual-icon" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                                    <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                                    <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                                </svg>
+                            </div>
+                            <div class="project-category-badge">Plataforma E-commerce</div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">NovaCart Marketplace</h3>
+                            <p class="project-summary">Plataforma de comércio eletrônico ultra veloz focada em acessibilidade, UX fluida de checkout e tempo de carregamento de páginas inferior a 1 segundo.</p>
+                            <div class="project-tags">
+                                <span class="tag">Semantic HTML</span>
+                                <span class="tag">CSS Variables</span>
+                                <span class="tag">API Integration</span>
+                                <span class="tag">A11y</span>
+                            </div>
+                            <button class="btn btn-card btn-view-more" id="btn-project-2" data-project="2">
+                                Ver mais
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card" id="project-card-3" data-project="3">
+                        <div class="project-image-wrapper">
+                            <div class="project-image-placeholder p-gradient-3">
+                                <svg class="project-visual-icon" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                </svg>
+                            </div>
+                            <div class="project-category-badge">Ferramenta Developer</div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">DevFlow Editor</h3>
+                            <p class="project-summary">Um ambiente de desenvolvimento simplificado e focado em produtividade para criação rápida de rascunhos de códigos diretamente no navegador.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5 Canvas</span>
+                                <span class="tag">Custom CSS3</span>
+                                <span class="tag">Local Storage</span>
+                                <span class="tag">Vanilla JS</span>
+                            </div>
+                            <button class="btn btn-card btn-view-more" id="btn-project-3" data-project="3">
+                                Ver mais
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contato">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tagline">Fale Conosco</span>
+                    <h2 class="section-title">Contato</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info-panel">
+                        <h3>Vamos criar algo incrível juntos?</h3>
+                        <p>
+                            Se você tem uma ideia de projeto interessante, quer discutir uma oportunidade de contratação ou simplesmente deseja dizer um olá, fique à vontade para me enviar uma mensagem!
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-title">E-mail</span>
+                                    <a href="mailto:thiago.dev@exemplo.com" class="detail-link">thiago.dev@exemplo.com</a>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-title">Localização</span>
+                                    <span class="detail-value">São Paulo, Brasil</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel">
+                        <form class="contact-form" id="contact-form-element">
+                            <div class="form-group">
+                                <label for="form-name">Nome</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="Seu nome completo" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">E-mail</label>
+                                <input type="email" id="form-email" class="form-input" placeholder="seu.email@exemplo.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Mensagem</label>
+                                <textarea id="form-message" class="form-input form-textarea" placeholder="Como posso ajudar você?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit" id="btn-submit-form">
+                                Enviar Mensagem
+                                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                        
+                        <!-- Success Message Container -->
+                        <div class="form-success-message" id="form-success-container">
+                            <div class="success-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                            </div>
+                            <h4>Mensagem Enviada!</h4>
+                            <p>Obrigado pelo contato. Retornarei o mais breve possível.</p>
+                            <button class="btn btn-secondary btn-sm" id="btn-reset-form">Enviar outra</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="footer-section">
+        <div class="footer-container">
+            <div class="footer-info">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-accent">&lt;</span>Thiago<span class="logo-accent">/&gt;</span>
+                </a>
+                <p class="footer-desc">Construindo interfaces ricas e soluções performáticas de ponta a ponta.</p>
+            </div>
+            
+            <div class="footer-socials" id="social-links-container">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link-icon" id="link-github" aria-label="GitHub Fictício">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link-icon" id="link-linkedin" aria-label="LinkedIn Fictício">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Thiago. Desenvolvido com amor e Vanilla Web Stack.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Details Modal -->
+    <div class="project-modal" id="details-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+        <div class="modal-overlay" id="modal-overlay-bg"></div>
+        <div class="modal-content-wrapper">
+            <button class="modal-close-btn" id="btn-close-modal" aria-label="Close Project Modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-body" id="modal-container-body">
+                <!-- Injected dynamically by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Main JavaScript Link -->
+    <script src="script.js"></script>
+</body>
+</html>
